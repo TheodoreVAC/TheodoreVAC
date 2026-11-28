@@ -1,11 +1,5 @@
 # Theodore
 
-🇬🇧 **English**
-19.
-I don't really know what I'm doing here.
-Anyway, you're already here.
-**Don't look too far.**
-раст
 
 ![Github Stats](https://github-readme-stats.vercel.app/api?username=TheodoreVAC&show_icons=true&border_radius=20&bg_color=0d1117&text_color=c9d1d9&title_color=58a6ff&icon_color=58a6ff&hide_border=true)<br>
 ![Top Langs](https://raw.githubusercontent.com/TheodoreVAC/TheodoreVAC/main/assets/top-langs.svg)
